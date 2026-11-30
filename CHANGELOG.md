@@ -2,6 +2,13 @@
 
 Every update to the Invoice Builder page is listed here, newest first. The version number also shows at the top left of the page.
 
+## v1.31.0 — 2026-12-01
+
+- Weekend work: Add weeks lists the Saturday and Sunday of each week, and the weekend right after the last week you billed. Tick a weekend day you worked and type the hours.
+- Weekend hours are charged at the hourly rate (it starts with the rate on the client's last invoice). Each weekend day is its own line on the invoice, e.g. Weekend work: Sat, Nov 28, 2026, with the hours, rate and amount.
+- Weekend days you already billed are greyed out, and a ticked weekend day needs its hours before it's added.
+- Fix: on the phone the Add weeks title no longer gets covered when you scroll the box.
+
 ## v1.30.2 — 2026-11-25
 
 - Account history fix: a week that was billed again on a later invoice is now charged only once, so the running balance matches what's really owed.
