@@ -2,6 +2,12 @@
 
 Every update to the Invoice Builder page is listed here, newest first. The version number also shows at the top left of the page.
 
+## v1.31.1 — 2026-12-01
+
+- Custom due date: in Payment terms choose Pick a due date, then pick the date. It starts one week after the issue date.
+- The invoice shows that date as the due date, and Overdue, days late, the Invoices list and emails use it.
+- A due date before the issue date is flagged, and the invoice stays On receipt until you fix it. Due on receipt and Net 7/15/30 work as before.
+
 ## v1.31.0 — 2026-12-01
 
 - Weekend work: Add weeks lists the Saturday and Sunday of each week, and the weekend right after the last week you billed. Tick a weekend day you worked and type the hours.
