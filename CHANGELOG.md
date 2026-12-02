@@ -2,6 +2,11 @@
 
 Every update to the Invoice Builder page is listed here, newest first. The version number also shows at the top left of the page.
 
+## v1.31.2 — 2026-12-02
+
+- Fix: when the app stays open for days, a new invoice you haven't saved yet now moves to today's date and number when you come back to it, open New invoice or save. Before, it could keep the day you first opened it (e.g. Nov 27).
+- If you pick the issue date yourself under Invoice details, that date is kept. Saved invoices keep their dates.
+
 ## v1.31.1 — 2026-12-01
 
 - Custom due date: in Payment terms choose Pick a due date, then pick the date. It starts one week after the issue date.
